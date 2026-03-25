@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<lksscope appVersion="v1.3.9">
+    <params>
+        <param value="0" name="linkType"/>
+        <param value="5000000" name="jClock"/>
+        <param value="1000000" name="uClock"/>
+        <param value="" name="commPort"/>
+        <param value="9600" name="commBaud"/>
+        <param value="" name="bleName"/>
+        <param value="" name="localIP"/>
+        <param value="" name="localPort"/>
+        <param value="" name="remoteIP"/>
+        <param value="" name="remotePort"/>
+        <param value="20000000" name="rttAddr"/>
+        <param value="1000" name="rttFreq"/>
+        <param value="1" name="sampleInterval"/>
+        <param value="20" name="uiInterval"/>
+        <param value="20" name="maxPoint"/>
+        <param value="1" name="checkAxf"/>
+    </params>
+    <layouts>
+        <param value="AdnQywADAAAAAAAAAAAAAAAABP8AAAVvAAAAAQAAAB8AAAT+AAAFbgAAAAAAAAAACgAAAAABAAAAHwAABP4AAAVu" name="geometry"/>
+        <param value="AAAA/wAAAAD9AAAAAQAAAAEAAAAAAAAAAPwCAAAABPsAAAAMAFIAVABUVH1O5IhMAAAAAAD/////AAAAwAD////7AAAACgBSAFQAVGVwY24AAAAAAP////8AAAEPAP////sAAAAIdTVnOmOnUjYAAAAAAP////8AAACsAP////sAAAAIj9CITGXlX9cAAAAAAP////8AAABdAP///wAABP4AAATnAAAABAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAMAAAAOAHQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAAAAAAAAAABIAdABvAG8AbABCAGEAcgBfADIBAAAAxP////8AAAAAAAAAAAAAABYAdABvAG8AbABCAGEAcgBMAG8AZwBvAQAAAn//////AAAAAAAAAAA=" name="state"/>
+    </layouts>
+    <tabs curPage="0">
+        <tab state="AAAA/wAAAAD9AAAAAQAAAAEAAAOoAAAEufwCAAAAAvsAAAAGZXBQPAAwAAAAAAAAAAQoAAAAAAAAAAD7AAAABmbyfr8AMAEAAAAAAAAEuQAAAEgA////AAAAAAAAAjIAAAAEAAAABAAAAAgAAAAI/AAAAAA=" geometry="AdnQywADAAAAAAAAAAAAAAAAA6cAAAS4AAAAAAAAAAD//////////wAAAAAAAAAACgAAAAAAAAAAAAAAA6cAAAS4" checked="1" title="标签页0"/>
+    </tabs>
+    <forms>
+        <form type="0" title="Form"/>
+        <form type="1" lv-width="150,100,100,100,100,100,100,100,100,100" title="自定义参数"/>
+        <form type="2" lv-width="150,100,100,100,100,100,100,100,100,100" mapFile="./Test/RyhandTest.axf" title="导入参数"/>
+        <form page="-1" type="3" title="运行日志" visible="0" floating="0"/>
+        <form page="-1" checkTStamp="0" type="4" syncFilePath="" encode="GBK" sync2File="0" title="RTT命令行" visible="0" floating="0"/>
+        <form page="-1" xTag="0" lineStyle="1" type="5" scatterStyle="1" xCount="1000" scrollType="0" max="500" autoRange="1" title="RTT数据" trigType="0" visible="0" trigName="" min="-500" floating="0" subMode="0" trigValue="0"/>
+        <form page="-1" type="12" lv-width="150,100,100,100,100" title="电机控制" visible="0" floating="0">
+            <var step="1" name="" lower="0" upper="100" desc="速度设定"/>
+            <var step="1" name="" lower="0" upper="100" desc="电流设定"/>
+            <var step="1" name="" lower="0" upper="100" desc="功率设定"/>
+            <var step="1" name="" lower="0" upper="1" desc="电机启停"/>
+        </form>
+        <form page="-1" type="6" title="Form" visible="0" floating="0"/>
+        <form refName="" min="-500" filterType="1" scrollType="0" type="8" trigValue="0" lineStyle="1" xTag="0" scatterStyle="1" floating="0" subMode="0" page="0" refValue="0" refType="0" autoRange="1" visible="1" trigType="0" xCount="94685.2" title="曲线0" trigName="" max="500">
+            <var name="current_sys_mode" color="#ff0000" subPlot="0" desc="current_sys_mode"/>
+            <var name="Frd.[0].info.status" color="#00ffff" subPlot="1" desc="Frd.[0].info.status"/>
+            <var name="Frd.[1].info.status" color="#00ff00" subPlot="2" desc="Frd.[1].info.status"/>
+            <var name="Frd.[2].info.status" color="#ff00ff" subPlot="3" desc="Frd.[2].info.status"/>
+            <var name="Frd.[3].info.status" color="#ffff00" subPlot="4" desc="Frd.[3].info.status"/>
+            <var name="Frd.[4].info.status" color="#800000" subPlot="5" desc="Frd.[4].info.status"/>
+            <var name="Frd.[5].info.status" color="#008000" subPlot="6" desc="Frd.[5].info.status"/>
+        </form>
+    </forms>
+</lksscope>
